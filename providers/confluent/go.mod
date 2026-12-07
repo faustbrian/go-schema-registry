@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/faustbrian/go-schema-registry/v3 v3.0.2
-	github.com/twmb/franz-go/pkg/sr v1.8.0
+	github.com/twmb/franz-go/pkg/sr v1.9.0
 	go.uber.org/goleak v1.3.0
 )
 
