@@ -14,7 +14,7 @@ require (
 require (
 	github.com/dlclark/regexp2/v2 v2.14.0 // indirect
 	github.com/golang/snappy v1.0.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
