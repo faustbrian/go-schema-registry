@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "confluent.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "4b1dbc2eb7b24cba296a845bcf4bb9d6071c59b67159616c89d108922c87c6fb",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "confluent.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "fb91fa4a82a638db15b98904d1f6ff1714f47ecea9dacc365fbd094f6b0851ff",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-map-key",
+      "path": "confluent_test.go",
+      "message_key": "missing-keys",
+      "source_fingerprint": "118b2645c522db99e2da484dafd56ccb39b970ea60c83e379d69928d28984fbb",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-map-key",
+      "path": "confluent_test.go",
+      "message_key": "missing-keys",
+      "source_fingerprint": "1b73e88b5b3f7425ea42ae8047a5acc63d45975df0882decc4970e500139914e",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-map-key",
+      "path": "confluent_test.go",
+      "message_key": "missing-keys",
+      "source_fingerprint": "2efe113251a149e23a044c6c0cdce7fed4a100d5cac6fc4c484c03bc32f5e89f",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-map-key",
+      "path": "confluent_test.go",
+      "message_key": "missing-keys",
+      "source_fingerprint": "334ada459eef5767195d2fce358f6f1b81de222aa282b9f305865f3046588afa",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-map-key",
+      "path": "confluent_test.go",
+      "message_key": "missing-keys",
+      "source_fingerprint": "69427ab96940dac92d190916e084ad41b074e3e9e64e85321e197c21971d0874",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-map-key",
+      "path": "confluent_test.go",
+      "message_key": "missing-keys",
+      "source_fingerprint": "9be90a6f819ee1786870668730eb302c70ffa7c4ca459e3207a0b562a703a586",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-map-key",
+      "path": "coverage_internal_test.go",
+      "message_key": "missing-keys",
+      "source_fingerprint": "b03851af4356200cb1ebb862942462f5b3eaa286f4764a325692bb0f98877bd5",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-map-key",
+      "path": "example_test.go",
+      "message_key": "missing-keys",
+      "source_fingerprint": "dadfc103519f7fdd8a06f88334bdd2fa7b5618d943509afad04f4a7021aaa209",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-map-key",
+      "path": "privacy_test.go",
+      "message_key": "missing-keys",
+      "source_fingerprint": "f3f1392a5c2427d3175f1fec49f81af41c154af7f62f73c4e32605786b4ed235",
+      "count": 1
+    }
+  ]
+}
