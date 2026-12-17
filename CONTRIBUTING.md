@@ -78,11 +78,21 @@ go in `.gitleaksignore` as exact finding fingerprints.
 
 Agent-run Go commands must use and remove a task-owned disposable `GOCACHE`.
 
-The Confluent service check (`providers/confluent/scripts/check-confluent.sh`)
-requires Docker, curl and its pinned Kafka and Schema Registry fixtures; both
-providers' Java wire comparisons (`scripts/check-wire-reference.sh` in each
-provider) require the pinned Maven container and artifact access. They run on
-request, not in ordinary CI. Glue's optional `liveintegration` check is
+The provider service and wire checks are not part of CI; run them on request
+from the repository root:
+
+```bash
+(cd providers/confluent && ./scripts/check-confluent.sh)
+(cd providers/confluent && ./scripts/check-wire-reference.sh)
+(cd providers/glue && ./scripts/check-wire-reference.sh)
+```
+
+The Confluent service check needs Docker, curl and its pinned Kafka and Schema
+Registry images; both Java wire comparisons need Docker, the pinned Maven
+image and artifact access. `make -C providers/confluent -f
+verification/package.mk confluent-interoperability` and `make -C
+providers/glue -f verification/package.mk glue-interoperability` run the same
+scripts. Glue's optional `liveintegration` check is
 separate read-only caller-selected AWS access, never ordinary CI. Use
 [RELEASING.md](RELEASING.md) for explicit module-selected rehearsal and
 deliberate publication. Report every unavailable or failed selected check.
