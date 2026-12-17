@@ -2,7 +2,6 @@
 
 [![CI](https://github.com/faustbrian/go-schema-registry/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/faustbrian/go-schema-registry/actions/workflows/ci.yml)
 [![CodeQL](https://img.shields.io/badge/CodeQL-required-blue)](https://github.com/faustbrian/go-schema-registry/actions/workflows/ci.yml)
-[![Documentation](https://img.shields.io/badge/docs-structural_checks_in_CI-blue)](docs/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-schema-registry/v3.svg)](https://pkg.go.dev/github.com/faustbrian/go-schema-registry/v3)
 [![Release](https://img.shields.io/github/v/release/faustbrian/go-schema-registry?sort=semver)](https://github.com/faustbrian/go-schema-registry/releases)
 [![Go](https://img.shields.io/badge/go-1.27.0-00ADD8?logo=go)](https://go.dev/)
@@ -39,11 +38,6 @@ Import the canonical provider-neutral package directly:
 ```go
 import schemaregistry "github.com/faustbrian/go-schema-registry/v3"
 ```
-
-For shared package families, selection guidance, ownership, and lifecycle
-vocabulary, see the versioned [v1.4.0 Golib ecosystem
-index](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/README.md)
-and its [Protocols and descriptions family](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/design-language.md#package-families-and-selection).
 
 ## Quick start
 
@@ -124,14 +118,12 @@ module's declared major; see
 [CHANGELOG.md](CHANGELOG.md) and [RELEASING.md](RELEASING.md).
 
 For standalone untagged tests, run `GOWORK=off go test ./... -count=1 -timeout=3m`
-from the affected module. `make check` and `make ci` use bounded public
-verification; Glue retains its integration-tagged faithful local SDK service.
-Explicit `make check-full` retains full conformance and provider wire/service
-qualification, including Docker-backed Java interoperability. Optional live AWS
-access remains caller-selected, not cloud certification from ordinary CI. See
-[CONTRIBUTING.md](CONTRIBUTING.md) and [RELEASING.md](RELEASING.md) for targeted
-cache races, active fuzzing and explicit release qualifications; CI rehearses
-selected releases but does not publish them.
+from the affected module. `scripts/check.sh` runs the same checks as CI; Glue
+retains its integration-tagged faithful local SDK service. Docker-backed
+provider wire/service checks run on request. Optional live AWS access remains
+caller-selected, not cloud certification from ordinary CI. See
+[CONTRIBUTING.md](CONTRIBUTING.md) and [RELEASING.md](RELEASING.md) for active
+fuzzing and explicit release qualifications.
 
 ## License
 
