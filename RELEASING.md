@@ -1,7 +1,7 @@
 # Releasing
 
-1. Run `make check-full`, then `golib release check --module .` and
-   `golib release dry-run --module .` for the selected module with provider
+1. Run `scripts/check.sh` and the selected module's provider service and wire
+   checks (see [CONTRIBUTING.md](CONTRIBUTING.md#verification)) with provider
    integration services explicitly configured where required.
 2. Confirm exact statement coverage and viable mutation kills for the core and
    each provider module.

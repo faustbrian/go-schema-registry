@@ -20,11 +20,6 @@ backend and protocol boundary is AWS Glue Schema Registry through AWS SDK for
 Go v2 Glue 1.169.1 and uncompressed header-version-3 framing compatible with
 AWS Glue Schema Registry Java SerDe 1.1.27.
 
-For shared package families, selection guidance, ownership, and lifecycle
-vocabulary, see the versioned [v1.4.0 Golib ecosystem
-index](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/README.md)
-and its [Protocols and descriptions family](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/design-language.md#package-families-and-selection).
-
 See the [specification decision register](docs/specification-decisions.md) for
 the exact API, lifecycle, unsupported-capability, and wire policies.
 
@@ -172,9 +167,8 @@ guide](../../docs/security.md) and [private reporting policy](../../SECURITY.md)
 
 ## Integration verification
 
-The explicit full `golib check --module providers/glue` route compares framing
-with the pinned official AWS Glue Schema Registry Java SerDe v1.1.27 in an
-isolated Maven container.
+`scripts/check-wire-reference.sh` compares framing with the pinned official AWS
+Glue Schema Registry Java SerDe v1.1.27 in an isolated Maven container.
 Under the `integration` test tag, the same provider contract runs the real AWS
 SDK v2 client against a faithful local Smithy JSON service. It requires no AWS
 account or credentials and
@@ -183,9 +177,8 @@ registration, duplicates, pending/available lifecycle, SDK throttling retries,
 quotas, malformed responses, cancellation, deadlines, unknown outcomes, and
 reconciliation.
 
-`golib check --local --module providers/glue` is the bounded ordinary route:
-it retains the manifest's integration tag and local SDK contract, but not the
-full Java comparison. Direct untagged Go tests are a separate boundary. Neither
+The repository's `scripts/check.sh` is the ordinary route: it sets the
+integration tag and runs the local SDK contract, but not the Java comparison. Direct untagged Go tests are a separate boundary. Neither
 route establishes live AWS certification.
 
 The `liveintegration` test remains a separate read-only check against a
@@ -228,8 +221,6 @@ failures, confirm header version 3, compression byte 0, UUID syntax and scope,
 and the payload bound; compression byte 5 requires a different implementation.
 
 See the [root package documentation](../../README.md) for the provider-neutral
-contract and explicit format packages. For ecosystem-wide package selection,
-use the immutable [v1.8.4 ecosystem index](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/README.md)
-and [Protocols and descriptions guidance](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/design-language.md#package-families-and-selection).
+contract and explicit format packages.
 
 Continue with the [documentation index](docs/README.md).
